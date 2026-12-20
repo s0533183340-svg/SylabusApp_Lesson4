@@ -1,0 +1,24 @@
+﻿<Window x:Class="UI_WPF_N.AddBookWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="הוספת ספר חדש" Height="380" Width="400"
+        FlowDirection="RightToLeft" WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="20">
+        <TextBlock Text="שם הספר:"/>
+        <TextBox x:Name="TitleBox" Margin="0,2,0,10"/>
+
+        <TextBlock Text="מחבר:"/>
+        <TextBox x:Name="AuthorBox" Margin="0,2,0,10"/>
+
+        <TextBlock Text="מספר עמודים:"/>
+        <TextBox x:Name="PagesBox" Text="200" Margin="0,2,0,10"/>
+
+        <TextBlock Text="הערות:"/>
+        <TextBox x:Name="NotesBox" Margin="0,2,0,10"/>
+
+        <TextBlock Text="קוד נושא (LibrarySubjectId):"/>
+        <TextBox x:Name="SubjectIdBox" Text="1" Margin="0,2,0,15"/>
+
+        <Button Content="שמור ספר" Height="32" Click="Save_Click"/>
+    </StackPanel>
+</Window>
